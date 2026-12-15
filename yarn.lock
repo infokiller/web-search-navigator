@@ -42,10 +42,10 @@
     chalk "^2.0.0"
     js-tokens "^4.0.0"
 
-"@babel/runtime@8.1.3":
-  version "8.1.3"
-  resolved "https://registry.yarnpkg.com/@babel/runtime/-/runtime-8.1.3.tgz#18d4e331a44653ffe0f07c36349f02ac720208dd"
-  integrity sha512-tno/enifiFAE77kbJadRE5wKfmzxlYvdB5Dj8yqmWoT49mDJE+wvLgvJY/EKt/jQllv369GMxyyJ9tKfTL33Nw==
+"@babel/runtime@8.1.5":
+  version "8.1.5"
+  resolved "https://registry.yarnpkg.com/@babel/runtime/-/runtime-8.1.5.tgz#f982d9d1c0105e7ecace0dedba07b8d7d039d943"
+  integrity sha512-XR0q8unX25uRjgbf0N34x/Tn8KCOkRnipHql9RNQZZ9pAgkmrps/C/sdnKPeNj9jIXQjE/cwQOBXRXB8b/LtRA==
 
 "@cacheable/memory@^2.2.0":
   version "2.2.0"
@@ -110,10 +110,10 @@
   resolved "https://registry.yarnpkg.com/@devicefarmer/adbkit-monkey/-/adbkit-monkey-2.0.0.tgz#1110cd4262000a7e3db0ba0582184c6eb29a2455"
   integrity sha512-lG0vEFDN6v6UQAwxVLzzRSC5z9su1Z7T02B0BHYFGh06DUAja/N42hWztJ63zsF0cNTJuUze8fNnWgpVUL5tLA==
 
-"@devicefarmer/adbkit@4.2.0":
-  version "4.2.0"
-  resolved "https://registry.yarnpkg.com/@devicefarmer/adbkit/-/adbkit-4.2.0.tgz#bf98bdb061e1902a1c73d43972afcbc1664adfca"
-  integrity sha512-0Dx0XTzqYyzqxXLvxak6WaMERrAeT/3mjIYOysM3nrG+ifCNTThfZwTR528pvQ7y4jgmhjqBNruEnrC38XhF8w==
+"@devicefarmer/adbkit@4.2.1":
+  version "4.2.1"
+  resolved "https://registry.yarnpkg.com/@devicefarmer/adbkit/-/adbkit-4.2.1.tgz#95d96621d66de3c39875aee1c9fff49cda0dbb0f"
+  integrity sha512-ZxirCUasGyUFdmSLPnf8zXczADo+Gjwy55ltcKayWBVXRAd7BtqCF54g15H3169Kw0CEOlOq8DjLTpFwAJ9BUA==
   dependencies:
     "@devicefarmer/adbkit-logcat" "^3.0.0"
     "@devicefarmer/adbkit-monkey" "^2.0.0"
@@ -354,10 +354,10 @@
   resolved "https://registry.yarnpkg.com/@keyv/serialize/-/serialize-1.1.1.tgz#0c01dd3a3483882af7cf3878d4e71d505c81fc4a"
   integrity sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==
 
-"@mdn/browser-compat-data@8.1.8":
-  version "8.1.8"
-  resolved "https://registry.yarnpkg.com/@mdn/browser-compat-data/-/browser-compat-data-8.1.8.tgz#5604db355f1532106c9e82b81ca8c53798772209"
-  integrity sha512-+RK7inkLeZ70kr9Mo+Y81JjZMpQIt0Sx40tHHU0hXGDSdf9YvlawH+4WlUpP3SE8rFLmjqGiTzL+qPPPnncWDw==
+"@mdn/browser-compat-data@8.1.10":
+  version "8.1.10"
+  resolved "https://registry.yarnpkg.com/@mdn/browser-compat-data/-/browser-compat-data-8.1.10.tgz#a240d0831a744e956a672cd86bcdc3ef58af34f8"
+  integrity sha512-hz+rLSYXWOcBI8OF+xMzVpA1vxbtYbYSPLPiw/IhKMTiKL7L5+YuyGDPr+QKhnRsgYERxvi4MYc0J74JTakD7A==
 
 "@nodelib/fs.scandir@2.1.5":
   version "2.1.5"
@@ -624,16 +624,16 @@ acorn@^8.16.0:
   resolved "https://registry.yarnpkg.com/acorn/-/acorn-8.16.0.tgz#4ce79c89be40afe7afe8f3adb902a1f1ce9ac08a"
   integrity sha512-UVJyE9MttOsBQIDKw1skb9nAwQuR5wuGD3+82K6JgJlm/Y+KI92oNsMNGZCYdDsVtRHSak0pcV5Dno5+4jh9sw==
 
-addons-linter@10.16.0:
-  version "10.16.0"
-  resolved "https://registry.yarnpkg.com/addons-linter/-/addons-linter-10.16.0.tgz#4d15c06c2ee9d0bd880d5818cdeec8adb26d43bb"
-  integrity sha512-27o/0gqUqnbiZ2gBxqhHp1PyGkMmCrkHrXEsPIf3o5D2Hof++Wdil3N/Fxd3IMm1CRgbx9zhWeSaaEOZQasElg==
+addons-linter@10.17.0:
+  version "10.17.0"
+  resolved "https://registry.yarnpkg.com/addons-linter/-/addons-linter-10.17.0.tgz#742e4eaef1c87a25f55a8e671f36357b04960c3f"
+  integrity sha512-otnoPcZnly0/uiUI8D3bZx7GE/SWtwuoAQU/ypkn3veGjnS+hju9PHa5EG64YxUjF1Oyt0JhGSV+2pmVgVSZqg==
   dependencies:
     "@fluent/syntax" "0.19.0"
     "@fregante/relaxed-json" "2.0.0"
-    "@mdn/browser-compat-data" "8.1.8"
+    "@mdn/browser-compat-data" "8.1.10"
     addons-moz-compare "1.4.0"
-    addons-scanner-utils "16.1.0"
+    addons-scanner-utils "17.1.0"
     ajv "8.20.0"
     cheerio "1.2.0"
     columnify "1.6.0"
@@ -645,7 +645,7 @@ addons-linter@10.16.0:
     eslint-visitor-keys "5.0.1"
     espree "11.2.0"
     esprima "4.0.1"
-    fast-json-patch "3.1.1"
+    fast-json-patch "3.1.2"
     image-size "2.1.0"
     json-merge-patch "1.0.2"
     pino "10.4.0"
@@ -660,10 +660,10 @@ addons-moz-compare@1.4.0:
   resolved "https://registry.yarnpkg.com/addons-moz-compare/-/addons-moz-compare-1.4.0.tgz#14af93c30f1c1bc4f670008df33fbe622f798dc3"
   integrity sha512-uAM48cRt09id5+A2M11f1iDYebISjrIKyFYHfBI3GzqqC5BoOLFMSAFqHRaRvChL07qYPmcVme6VMoCKo19d6Q==
 
-addons-scanner-utils@16.1.0:
-  version "16.1.0"
-  resolved "https://registry.yarnpkg.com/addons-scanner-utils/-/addons-scanner-utils-16.1.0.tgz#f5f2fe21890754a354ebf50448edf908c6fec9a4"
-  integrity sha512-ppL/WxCt4e3AeK0AonYq9vBi3o0Bz8fC11V90DhDMChEZU3KLPnUKYTtbw5oYRAGZDyL7p4Dov3nvd3b9JrEtw==
+addons-scanner-utils@17.1.0:
+  version "17.1.0"
+  resolved "https://registry.yarnpkg.com/addons-scanner-utils/-/addons-scanner-utils-17.1.0.tgz#740959a868abd736e230f6fc2240079d2d2a1976"
+  integrity sha512-c0S0UCXBi/FzkwxII0eDJYG8KnYTq70XGh9LIMxVHJpmwNMRZ914WFDJXzNu1vMiPOObkfG+DATzgQKmumbBTg==
   dependencies:
     common-tags "1.8.2"
     first-chunk-stream "3.0.0"
@@ -1870,10 +1870,10 @@ fast-glob@^3.3.3:
     merge2 "^1.3.0"
     micromatch "^4.0.8"
 
-fast-json-patch@3.1.1:
-  version "3.1.1"
-  resolved "https://registry.yarnpkg.com/fast-json-patch/-/fast-json-patch-3.1.1.tgz#85064ea1b1ebf97a3f7ad01e23f9337e72c66947"
-  integrity sha512-vf6IHUX2SBcA+5/+4883dsIjpBTqmfBjmYiWK1savxQmFk4JfBMLa7ynTYOs1Rolp/T1betJxHiGD3g1Mn8lUQ==
+fast-json-patch@3.1.2:
+  version "3.1.2"
+  resolved "https://registry.yarnpkg.com/fast-json-patch/-/fast-json-patch-3.1.2.tgz#e6f745258f970186cc016f0212319d6794e8fa72"
+  integrity sha512-Dhr5mVii8hIvjkp0Xdrun9B3GlXe3j+L4Ymv8J0h3Di996xoBi8qSDQ/sqSNKZd1NEqx55ZfcseG1MphW7MkHg==
 
 fast-json-stable-stringify@^2.0.0:
   version "2.1.0"
@@ -2774,10 +2774,10 @@ isobject@^3.0.0, isobject@^3.0.1:
   resolved "https://registry.yarnpkg.com/isobject/-/isobject-3.0.1.tgz#4e431e92b11a9731636aa1f9c8d1ccbcfdab78df"
   integrity sha1-TkMekrEalzFjaqH5yNHMvP2reN8=
 
-jose@6.2.18:
-  version "6.2.18"
-  resolved "https://registry.yarnpkg.com/jose/-/jose-6.2.18.tgz#81428d8ed8f7fc9332025836b4ec2d4365a67afb"
-  integrity sha512-doV4thUwgkrycJH4yLeqwTGIIZphHl+pk7CPReuMIhYhncmgzdko85MaCG4YQFTxqMFr1/oEH32tZuKKovcDEg==
+jose@6.2.19:
+  version "6.2.19"
+  resolved "https://registry.yarnpkg.com/jose/-/jose-6.2.19.tgz#c7a81823ad688f0291bcc34ce72b4719d0d0a2c7"
+  integrity sha512-NnThKzdK4dJTUQOBoMB0bF3Xmw4EtbFTo4xzeLaoBwcuOdBVDQcKB3/86DUTWjVMXkZOdaqZVo2OU6DllhS+9Q==
 
 js-tokens@^4.0.0:
   version "4.0.0"
@@ -5040,14 +5040,14 @@ wcwidth@^1.0.0:
   dependencies:
     defaults "^1.0.3"
 
-web-ext@^10.9.0:
-  version "10.9.0"
-  resolved "https://registry.yarnpkg.com/web-ext/-/web-ext-10.9.0.tgz#e0c52603d3880d0966300b040eae59f9f96e89d4"
-  integrity sha512-s4m5bR4THhTrXf9MmJ1aXyCQPmqth1aMFQHaQWh4vAXCB8NOgMtaUBfeXD8haRPmwKqNvw1b6cNXZ5xjIAXEUg==
+web-ext@^10.10.0:
+  version "10.10.0"
+  resolved "https://registry.yarnpkg.com/web-ext/-/web-ext-10.10.0.tgz#2aa0d9666962c58f4f6dac3dc2da032979b0bde6"
+  integrity sha512-/HXG2k7AGJ/87LhEjRIUaryJJqjs6UER7xG+o64z63y7ivdGMYHnuZE3J+k0WuohshHyROCPEV/puHomPg15Mg==
   dependencies:
-    "@babel/runtime" "8.1.3"
-    "@devicefarmer/adbkit" "4.2.0"
-    addons-linter "10.16.0"
+    "@babel/runtime" "8.1.5"
+    "@devicefarmer/adbkit" "4.2.1"
+    addons-linter "10.17.0"
     camelcase "10.0.0"
     chrome-launcher "1.2.3"
     debounce "4.0.0"
@@ -5056,7 +5056,7 @@ web-ext@^10.9.0:
     firefox-profile "4.7.1"
     fx-runner "1.7.0"
     https-proxy-agent "^9.1.0"
-    jose "6.2.18"
+    jose "6.2.19"
     jszip "3.10.2"
     multimatch "8.0.0"
     open "11.0.4"
