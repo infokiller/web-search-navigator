@@ -30,7 +30,7 @@
   },
   "devDependencies": {
     "@typescript-eslint/eslint-plugin": "^8.76.0",
-    "@typescript-eslint/parser": "^8.76.0",
+    "@typescript-eslint/parser": "^8.77.0",
     "eslint": "^10.17.0",
     "eslint-config-google": "^0.14.0",
     "eslint-plugin-json": "^5.0.0",
