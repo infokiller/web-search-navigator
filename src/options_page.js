@@ -53,6 +53,7 @@ const generateURLPatterns = (prefix, domains, suffix) => {
 
 // Authorized urls for compatible search engines
 const OPTIONAL_PERMISSIONS_URLS = {
+  'duckduckgo': ['https://duckduckgo.com/*', 'https://www.duckduckgo.com/*'],
   'brave-search': ['https://search.brave.com/*'],
   'startpage': [
     // It used to be 'https://www.startpage.com/*/*search*' but when requesting
@@ -124,6 +125,10 @@ const setSearchEnginePermission_ = async (checkbox) => {
 class OptionsPageManager {
   async init() {
     await this.loadOptions();
+    const duckduckgo = document.getElementById('duckduckgo');
+    duckduckgo.addEventListener('change', () => {
+      setSearchEnginePermission_(duckduckgo);
+    });
     const braveSearch = document.getElementById('brave-search');
     braveSearch.addEventListener('change', () => {
       setSearchEnginePermission_(braveSearch);
@@ -240,6 +245,12 @@ class OptionsPageManager {
 
   loadSearchEnginePermissions_(permissions) {
     // Check what URLs we have permission for.
+    const duckduckgo = document.getElementById('duckduckgo');
+    duckduckgo.checked = OPTIONAL_PERMISSIONS_URLS['duckduckgo'].every(
+        (url) => {
+          return permissions.origins.includes(url);
+        },
+    );
     const braveSearch = document.getElementById('brave-search');
     braveSearch.checked = OPTIONAL_PERMISSIONS_URLS['brave-search'].every(
         (url) => {
