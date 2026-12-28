@@ -81,7 +81,6 @@ class SearchResult {
   }
 }
 
-// eslint-disable-next-line
 /**
  * @param {Array} includedSearchResults An array of
  * tuples.  Each tuple contains collection of the search results optionally
@@ -144,12 +143,10 @@ const getFixedSearchBoxTopMargin = (searchBoxContainer, element) => {
 };
 
 // https://stackoverflow.com/a/7000222/2870889
-// eslint-disable-next-line no-unused-vars
 const isFirefox = () => {
   return navigator.userAgent.toLowerCase().indexOf('firefox') >= 0;
 };
 
-// eslint-disable-next-line no-unused-vars
 const getDefaultBottomMargin = (element) => {
   return 28;
 };
@@ -341,7 +338,6 @@ class GoogleSearch {
       // Jobs cards
       {
         // nodes: document.querySelectorAll('#search a[href*="htivrt=jobs"]'),
-        // eslint-disable-next-line max-len
         nodes: document.querySelectorAll('#search li a[href*="htivrt=jobs"]'),
         highlightedElementSelector: (n) => n.closest('li'),
         highlightClass: 'wsn-google-focused-job-card',
@@ -654,7 +650,7 @@ class GoogleSearch {
     if (period === 'a') {
       searchParams.delete('tbs');
     } else if (period) {
-      let newTbs = '';
+      let newTbs;
       if (period === 'v') {
         if (currentPeriod === 'li:1') {
           newTbs = '';
