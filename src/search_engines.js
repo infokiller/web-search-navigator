@@ -650,7 +650,7 @@ class GoogleSearch {
     if (period === 'a') {
       searchParams.delete('tbs');
     } else if (period) {
-      let newTbs = '';
+      let newTbs;
       if (period === 'v') {
         if (currentPeriod === 'li:1') {
           newTbs = '';
