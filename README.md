@@ -87,10 +87,31 @@ Install from
 
 ### Safari (experimental)
 
-> NOTE: Safari is supported on a best-effort basis and isn't packaged yet.
+Safari support is best effort. On macOS, you can test the extension without
+Xcode if Safari has an **Add Temporary Extension** button.
 
-Follow
-[these steps](https://github.com/infokiller/web-search-navigator/issues/64#issuecomment-1166552333).
+1. If you already have the test ZIP, skip to the next step. Otherwise, from
+   the repository root with Yarn Classic and `zip` installed, run
+   `yarn install --frozen-lockfile` and
+   `./tools/make-safari.sh`. This builds the dependencies and creates
+   `build/safari/package.zip`.
+1. In **Safari > Settings > Advanced**, enable **Show features for web
+   developers** if the **Developer** tab is missing.
+1. In **Developer**, click **Add Temporary Extension**, authenticate if prompted
+   and select the ZIP directly.
+1. In **Extensions**, check that Web Search Navigator is enabled under
+   **Temporary**. Open a [Google search](https://www.google.com/search?q=webkit),
+   click the extension's toolbar button and choose **Allow for One Day** for
+   Google only. Reload if the results are already open.
+1. With focus outside the search box, press `j` and `k` to move between results.
+   Try `⌘Enter` to open the selected result in a background tab and `Enter` to
+   open it in the current tab. In the search box, typing `jk` should enter text.
+
+To remove the extension, select it in **Extensions** and click **Uninstall**.
+[Safari removes temporary extensions](https://developer.apple.com/documentation/safariservices/running-your-safari-web-extension)
+when you quit Safari or after 24 hours. Add the ZIP again to resume testing.
+See [#64](https://github.com/infokiller/web-search-navigator/issues/64#issuecomment-1166552333)
+for the older Xcode instructions.
 
 ## Keybindings
 
@@ -195,6 +216,10 @@ yarn install && yarn build --env production && ./tools/make-chrome.sh
 
 Then, upload the bundle to the browser store from
 `./build/chrome/package.zip`/`./build/firefox/package.zip`.
+
+For [Safari testing on macOS](#safari-experimental), run
+`./tools/test-safari.sh` after installing dependencies to build and verify the
+temporary ZIP. This check also requires `unzip`.
 
 ### Adding a new search engine
 

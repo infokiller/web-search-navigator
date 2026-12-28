@@ -10,5 +10,7 @@ jobs:
     - uses: actions/setup-node@v3
     - name: Install modules
       run: yarn install
+    - name: Test Safari package
+      run: ./tools/test-safari.sh
     - name: Run linters
       run: yarn run check
