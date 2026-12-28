@@ -1,3 +1,5 @@
+/* global require, process */
+
 const fs = require('node:fs');
 const path = require('node:path');
 const manifest = require('../src/manifest.json');
