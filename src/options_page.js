@@ -233,7 +233,7 @@ class OptionsPageManager {
     try {
       await this.options.save();
       this.flashMessage('Options saved');
-    } catch (e) {
+    } catch {
       this.flashMessage('Error when saving options');
     }
   }
@@ -327,7 +327,7 @@ class OptionsPageManager {
       await this.options.clear();
       await this.loadOptions();
       this.flashMessage('Options set to defaults');
-    } catch (e) {
+    } catch {
       this.flashMessage('Error when setting options to defaults');
     }
   }
