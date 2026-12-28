@@ -71,13 +71,13 @@ class SearchResult {
     if (!this.#containerSelector) {
       return this.#element;
     }
-    return this.#containerSelector(this.#element);
+    return this.#containerSelector(this.#element) ?? this.anchor;
   }
   get highlightedElement() {
     if (!this.#highlightedElementSelector) {
       return this.#element;
     }
-    return this.#highlightedElementSelector(this.#element);
+    return this.#highlightedElementSelector(this.#element) ?? this.anchor;
   }
 }
 
