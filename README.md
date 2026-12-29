@@ -7,7 +7,7 @@
 [![Linters](https://github.com/infokiller/web-search-navigator/actions/workflows/lint.yml/badge.svg)](https://github.com/infokiller/web-search-navigator/actions/workflows/lint.yml)
 
 Browser extension that adds configurable keyboard shortcuts to Google search,
-YouTube, Startpage, Brave Search, Google Scholar, Github, Gitlab, and Amazon.
+YouTube, Startpage, Brave Search, Google Scholar, GitHub, Gitlab, and Amazon.
 
 ![Demo flow](./assets/demo.gif?raw=true)
 
@@ -48,7 +48,7 @@ YouTube, Startpage, Brave Search, Google Scholar, Github, Gitlab, and Amazon.
 - Supports both key combos and key sequences
 - Custom CSS rules to control the look of highlighted results
 - Experimental and optional support for YouTube, Startpage, Brave Search, Google
-  Scholar, Github, Gitlab, and Amazon (needs to be enabled in the options). Note
+  Scholar, GitHub, Gitlab, and Amazon (needs to be enabled in the options). Note
   that the extension does not have permissions for these optional websites
   unless you explicitly enable them.
 
@@ -132,11 +132,11 @@ Follow
 ### Coding style
 
 To check the code for linting and formatting errors, run `yarn run check`. We
-use a Javascript coding style based on
+use a JavaScript coding style based on
 [Google's](https://google.github.io/styleguide/jsguide.html). We use the
 following tools to lint the code enforce a consistent style:
 
-- Javascript: [eslint](https://eslint.org/) for both linting and formatting
+- JavaScript: [eslint](https://eslint.org/) for both linting and formatting
 - CSS: [Stylelint](https://stylelint.io/) for linting and
   [Prettier](https://prettier.io/) for formatting
 - Markdown: [Markdownlint](https://github.com/igorshubovych/markdownlint-cli)
