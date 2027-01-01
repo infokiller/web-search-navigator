@@ -31,12 +31,18 @@ html[dark], [dark] {
 .wsn-google-focused-link::before,
 .wsn-google-focused-map::before,
 .wsn-gitlab-focused-link::before,
+.wsn-duckduckgo-focused-link::before,
 .wsn-brave-search-focused-link::before,
 .wsn-startpage-focused-link::before {
     content: "\u25BA";
     margin-right: 25px;
     left: -25px;
     position: absolute;
+}
+
+.wsn-duckduckgo-focused-link {
+  position: relative;
+  overflow: visible !important;
 }
 
 .wsn-brave-search-focused-news {

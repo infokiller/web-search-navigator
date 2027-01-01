@@ -756,6 +756,115 @@ class GoogleSearch {
   }
 }
 
+class DuckDuckGo {
+  constructor(options) {
+    this.options = options;
+  }
+
+  get urlPattern() {
+    return /^https:\/\/(www\.)?duckduckgo\.com\//;
+  }
+
+  get searchBoxSelector() {
+    return '#search_form_input, input[name="q"]';
+  }
+
+  getTopMargin(element) {
+    return getFixedSearchBoxTopMargin(
+        document.querySelector('#header_wrapper, .header-wrap'),
+        element,
+    );
+  }
+
+  onChangedResults(callback) {
+    const containers = document.querySelectorAll(
+        '#react-layout, #links_wrapper, .results--main',
+    );
+    const observer = new MutationObserver(
+        debounce((mutationsList, observer) => {
+          callback(true);
+        }, 50),
+    );
+    for (const container of containers) {
+      observer.observe(container, {
+        attributes: false,
+        childList: true,
+        subtree: true,
+      });
+    }
+  }
+
+  getSearchResults() {
+    const includedElements = [
+      // Organic web results (React layout and classic layout).
+      {
+        nodes: document.querySelectorAll(
+            'a[data-testid="result-title-a"], #links h2 a.result__a',
+        ),
+        highlightClass: 'wsn-duckduckgo-focused-link',
+        containerSelector: (n) =>
+          n.closest('article[data-testid="result"], .result'),
+      },
+      // Load more results button.
+      {
+        nodes: document.querySelectorAll('#more-results, .result--more__btn'),
+        highlightClass: 'wsn-duckduckgo-focused-link',
+      },
+    ];
+    const excludedElements = document.querySelectorAll(
+        [
+          '[data-testid="ad"] a',
+          '.result--ad a',
+          '[data-nrn="ad"] a',
+        ].join(', '),
+    );
+    return getSortedSearchResults(includedElements, excludedElements);
+  }
+
+  get nextPageButton() {
+    return selectorElementGetter('#more-results, .result--more__btn');
+  }
+
+  get tabs() {
+    return {
+      navigateSearchTab: selectorElementGetter(
+          'a[data-zci-link="web"], a[href*="ia=web"]',
+      ),
+      navigateImagesTab: selectorElementGetter(
+          'a[data-zci-link="images"], a[href*="ia=images"]',
+      ),
+      navigateVideosTab: selectorElementGetter(
+          'a[data-zci-link="videos"], a[href*="ia=videos"]',
+      ),
+      navigateMapsTab: selectorElementGetter(
+          'a[data-zci-link="local"], a[href*="ia=local"]',
+      ),
+      navigateNewsTab: selectorElementGetter(
+          'a[data-zci-link="news"], a[href*="ia=news"]',
+      ),
+      navigateShoppingTab: selectorElementGetter(
+          'a[data-zci-link="shopping"], a[href*="ia=shopping"]',
+      ),
+    };
+  }
+
+  changeTools(period) {
+    const searchParams = new URLSearchParams(window.location.search);
+    if (period === 'a') {
+      searchParams.delete('df');
+    } else if (['d', 'w', 'm', 'y'].includes(period)) {
+      searchParams.set('df', period);
+    } else {
+      return false;
+    }
+    const newSearchString = '?' + searchParams.toString();
+    if (newSearchString !== window.location.search) {
+      window.location.search = newSearchString;
+    }
+    return false;
+  }
+}
+
 class BraveSearch {
   constructor(options) {
     this.options = options;
@@ -1547,6 +1656,7 @@ class CustomGitlab extends Gitlab {
 const getSearchEngine = (options) => {
   const searchEngines = [
     new GoogleSearch(options),
+    new DuckDuckGo(options),
     new BraveSearch(options),
     new StartPage(options),
     new YouTube(options),

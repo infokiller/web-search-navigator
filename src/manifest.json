@@ -2,7 +2,7 @@
     "manifest_version": 2,
     "name": "Web Search Navigator",
     "version": "0.5.2",
-    "description": "Keyboard shortcuts for Google search, YouTube, Startpage, Brave Search, Google Scholar, Github, Gitlab, and Amazon.",
+    "description": "Keyboard shortcuts for Google search, YouTube, DuckDuckGo, Startpage, Brave Search, Google Scholar, Github, Gitlab, and Amazon.",
     "author": "Web Search Navigator",
     "icons": {
         "16": "icon16.png",
@@ -238,6 +238,8 @@
     ],
     "optional_permissions": [
         "https://*/*",
+        "https://duckduckgo.com/*",
+        "https://www.duckduckgo.com/*",
         "https://search.brave.com/*",
         "https://startpage.com/*",
         "https://www.startpage.com/*",
