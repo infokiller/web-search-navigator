@@ -1,6 +1,6 @@
 'use strict';
 
-/* eslint-env node */
+/* global exports, process, require */
 
 const gulp = require('gulp');
 const gulpif = require('gulp-if');

@@ -6,9 +6,11 @@ jobs:
   lint:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v3
-    - uses: actions/setup-node@v3
+    - uses: actions/checkout@v7
+    - uses: actions/setup-node@v7
     - name: Install modules
       run: yarn install
+    - name: Test Safari package
+      run: ./tools/test-safari.sh
     - name: Run linters
       run: yarn run check
