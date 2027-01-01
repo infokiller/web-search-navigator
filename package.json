@@ -22,18 +22,21 @@
     "shellcheck": "shellcheck tools/*.sh",
     "shfmt-check": "shfmt -i 2 -sr -ci -d tools",
     "shfmt-format": "shfmt -i 2 -sr -ci -w tools",
-    "check": "yarn run eslint && yarn run stylelint && yarn run shellcheck && yarn run prettier-markdown-check"
+    "test": "node tools/test-search-result.js",
+    "check": "yarn run test && yarn run eslint && yarn run stylelint && yarn run shellcheck && yarn run prettier-markdown-check"
   },
   "dependencies": {
     "mousetrap": "^1.6.5",
     "webextension-polyfill": "^0.12.0"
   },
   "devDependencies": {
+    "@eslint/js": "9.39.4",
     "@typescript-eslint/eslint-plugin": "^8.77.0",
     "@typescript-eslint/parser": "^8.79.0",
     "eslint": "^10.17.0",
     "eslint-config-google": "^0.14.0",
     "eslint-plugin-json": "^5.0.0",
+    "globals": "^14.0.0",
     "gulp": "^5.0.1",
     "gulp-if": "^3.0.0",
     "gulp-terser": "^2.1.0",
